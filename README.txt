@@ -1,7 +1,7 @@
 EQUAL WORLD MAP: 195 COUNTRIES THAT EACH MAKE THE SAME MONEY
 From the Nils Explains video "I Redrew the World So Every Country Makes the Same Money"
 Video: <VIDEO LINK>
-Look at the map: https://hemplover.github.io/equal-world-map/
+Look at the map: https://pinkexplainer.github.io/equal-world-map/
 That page lets you tap or search any place and see which of the 195 new countries it would be in.
 
 FILES
